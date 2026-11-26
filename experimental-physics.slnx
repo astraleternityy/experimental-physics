@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="experimental-physics/experimental-physics.vcxproj" Id="f443afc9-1800-4310-a241-23f16dd34d94" />
+</Solution>
